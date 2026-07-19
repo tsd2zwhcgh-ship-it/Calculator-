@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Premium Age Calculator</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<script src="https://kit.fontawesome.com/6d2ea823d0.js" crossorigin="anonymous"></script>
+
+</head>
+
+<body>
+
+<div class="background">
+<div class="circle one"></div>
+<div class="circle two"></div>
+<div class="circle three"></div>
+</div>
+
+<button id="themeBtn">
+<i class="fas fa-moon"></i>
+</button>
+
+<div class="container">
+
+<h1>🎂 Premium Age Calculator</h1>
+
+<p class="subtitle">
+Find your exact age instantly.
+</p>
+
+<div class="inputBox">
+
+<label>Date of Birth</label>
+
+<input type="date" id="dob">
+
+<button id="calculateBtn">
+
+<i class="fas fa-calculator"></i>
+
+Calculate Age
+
+</button>
+
+</div>
+
+<div class="cards">
+
+<div class="card">
+<span id="years">0</span>
+<small>Years</small>
+</div>
+
+<div class="card">
+<span id="months">0</span>
+<small>Months</small>
+</div>
+
+<div class="card">
+<span id="days">0</span>
+<small>Days</small>
+</div>
+
+</div>
+
+<div class="details">
+
+<div class="detail">
+
+<i class="fas fa-calendar-alt"></i>
+
+<p>
+Day of Birth:
+<span id="birthDay">--</span>
+</p>
+
+</div>
+
+<div class="detail">
+
+<i class="fas fa-star"></i>
+
+<p>
+Zodiac:
+<span id="zodiac">--</span>
+</p>
+
+</div>
+
+<div class="detail">
+
+<i class="fas fa-birthday-cake"></i>
+
+<p>
+Next Birthday:
+<span id="birthdayLeft">--</span>
+</p>
+
+</div>
+
+<div class="detail">
+
+<i class="fas fa-clock"></i>
+
+<p>
+Live Age:
+<span id="liveAge">--</span>
+</p>
+
+</div>
+
+</div>
+
+<div class="extra">
+
+<div class="box">
+
+<h3>Total Days</h3>
+
+<p id="totalDays">0</p>
+
+</div>
+
+<div class="box">
+
+<h3>Total Weeks</h3>
+
+<p id="totalWeeks">0</p>
+
+</div>
+
+<div class="box">
+
+<h3>Total Hours</h3>
+
+<p id="totalHours">0</p>
+
+</div>
+
+<div class="box">
+
+<h3>Total Minutes</h3>
+
+<p id="totalMinutes">0</p>
+
+</div>
+
+<div class="box">
+
+<h3>Total Seconds</h3>
+
+<p id="totalSeconds">0</p>
+
+</div>
+
+</div>
+
+<div class="buttons">
+
+<button id="copyBtn">
+
+<i class="fas fa-copy"></i>
+
+Copy
+
+</button>
+
+<button id="shareBtn">
+
+<i class="fas fa-share-alt"></i>
+
+Share
+
+</button>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
